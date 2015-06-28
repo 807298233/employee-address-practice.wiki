@@ -18,7 +18,7 @@ http://localhost:3000/homes/index.json?name=ceshi
 | name |Y|string|企业名称|
 
 ### 接口返回
-{
+{````
     "status": 
      { 
          "code":"20000",
