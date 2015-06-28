@@ -18,7 +18,8 @@ http://localhost:3000/homes/index.json?name=ceshi
 | name |Y|string|企业名称|
 
 ### 接口返回
-{````
+```
+{
     "status": 
      { 
          "code":"20000",
@@ -34,9 +35,8 @@ http://localhost:3000/homes/index.json?name=ceshi
               .....
           ]
      }
-```
 }
-
+````
 ### 接口响应状态码说明
 | 参数名 | 是否都有 | 参数类型 | 参数说明 |
 |20000| Y|string|接口调用成功|
