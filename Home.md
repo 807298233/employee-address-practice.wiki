@@ -14,7 +14,7 @@
 http://localhost:3000/homes/index.json?name=ceshi
 
 ### 接口参数
-|** 参数名 **|** 是否必须 **| 参数类型 | 参数说明 |
+| 参数名 | 是否必须 | 参数类型 | 参数说明 |
 | name |Y|string|企业名称|
 
 ### 接口返回
