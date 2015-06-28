@@ -15,7 +15,6 @@ http://localhost:3000/homes/index.json?name=ceshi
 
 ### 接口参数
 | 参数名 | 是否必须 | 参数类型 | 参数说明 |
-----------------------------------------
 | name |Y|string|企业名称|
 
 ### 接口返回
@@ -43,6 +42,6 @@ http://localhost:3000/homes/index.json?name=ceshi
 |50000| Y|string|接口调用失败|
 
 ### 接口版本及作者信息
-|版本|时间|作者|说明|
+| 版本 | 时间 | 作者 | 说明 |
 |v1.0|2015-06-28|Lucky|demo|
 
