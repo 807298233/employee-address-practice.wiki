@@ -1,5 +1,3 @@
-### Welcome to the employee-address-practice wiki!
-
 ###API接口调用说明
 
 ### 通过名称查询企业接口
@@ -7,11 +5,13 @@
 ### 接口地址
 /homes/index
 
-## 请求方式    GET
-## 调用方式    同步
-## 客户端验证  无 
+### 接口调用方式
+ 请求方式    GET
+ 调用方式    同步
+ 客户端验证  无 
 
-接口调用示例   http://localhost:3000/homes/index.json?name=ceshi
+### 接口调用示例   
+http://localhost:3000/homes/index.json?name=ceshi
 
 ### 接口参数
 | 参数名 | 是否必须 | 参数类型 | 参数说明 |
