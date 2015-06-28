@@ -34,6 +34,7 @@ http://localhost:3000/homes/index.json?name=ceshi
               .....
           ]
      }
+```
 }
 
 ### 接口响应状态码说明
